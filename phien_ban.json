@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.0.1",
+ "phien_ban": "1.0.2",
  "ngay": "2026-11-27",
- "ghi_chu": "Thêm điểm AI, nạp tiền qua mã QR.",
+ "ghi_chu": "Sửa lỗi điểm AI không hiện",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.1/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "796501df7b8044020503f6649952ad79c02fe77f5746745387152321b9a09cf2",
- "kich_thuoc": 53594865,
- "chu_ky": "KE9IUR/VHjTweDyV8K0W7jGGPgIlQDPGRuliOemPQjZgsmmcCZesOZaKjmab2bj+teD/KuvC93GIJ/mF7w2qBQ=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.2/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "46dc62ce242d83fdfd37ef10738fe04a6944aa8bd8d60c24d51f978493342e7e",
+ "kich_thuoc": 53596270,
+ "chu_ky": "GmxXfIEoQVaLaNiL6XSiMZKKNW+rEQ3IMcePG5BUbnXO55/CYaUr7wXNGO9Qyp5237uUij4iv/IW+9PpUqgmDA=="
 }
