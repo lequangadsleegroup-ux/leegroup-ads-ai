@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.0.5",
+ "phien_ban": "1.0.6",
  "ngay": "2026-11-27",
- "ghi_chu": "Sửa AI ví điểm, sửa lấy đơn hàng",
+ "ghi_chu": "Chọn ngày, danh sách camp GMV Max",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.5/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "7d23025f790a5c1ea5da2eccbc3c9157243beada352980ba60626a846d9340d0",
- "kich_thuoc": 53607749,
- "chu_ky": "LkspTjEttEO8k2gJoi0bLohdv9aatqYp0xS+8eGMg2qYSCh8A3IceKSDYaxuLzh4TqLjIyWZW2lqIhnB1CifAA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.6/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "df13dfc7c805ad6945288ef02123e28e22c3d89b6acd434dc1e24863adb928eb",
+ "kich_thuoc": 53616653,
+ "chu_ky": "xcZXBcGylDO9TUqU+EeIo3/0Y61WV8dmNEnkXTKMVS0pbsfpfx/CCspmSQ/ynbvikw1TMW9xpgoS1FEQiBRHBg=="
 }
