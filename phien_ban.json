@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.0.6",
+ "phien_ban": "1.0.7",
  "ngay": "2026-11-27",
- "ghi_chu": "Chọn ngày, danh sách camp GMV Max",
+ "ghi_chu": "Tự sửa 3 giây đầu video bị TikTok loại và tải lên Nội dung sáng tạo để chạy GMV Max",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.6/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "df13dfc7c805ad6945288ef02123e28e22c3d89b6acd434dc1e24863adb928eb",
- "kich_thuoc": 53616653,
- "chu_ky": "xcZXBcGylDO9TUqU+EeIo3/0Y61WV8dmNEnkXTKMVS0pbsfpfx/CCspmSQ/ynbvikw1TMW9xpgoS1FEQiBRHBg=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.7/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "3332a6ee91f026c566995df62504b639fb8bb50b2a47d75eccd9f9721ff355eb",
+ "kich_thuoc": 92569038,
+ "chu_ky": "ZJsnROlZafmZlk3PegWxv8LuW0VM2CT39UFncxzVu3ojr92jhT5k81awDlQs/1jnxkG6dSOMH8GBhtkoTAQtAA=="
 }
