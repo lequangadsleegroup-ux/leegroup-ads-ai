@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.0.3",
+ "phien_ban": "1.0.4",
  "ngay": "2026-11-27",
- "ghi_chu": "Sửa lỗi không mở được trình duyệt đăng nhập TikTok",
+ "ghi_chu": "Tự lấy đơn hàng, tài chính, chi phí GMV Max; xem TikTok trực tiếp",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.3/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "36b52de0aeb09ccb6c08dfea27a8bd03b809294aa6cadf928bcc8ace92d68bd7",
- "kich_thuoc": 53596110,
- "chu_ky": "K8x8qcoha/bpoFJf4EVRrd34+eNwpONUYG2cDKSYAbVDAPqG8GzMdFt/2k820ToNfjhgITkXZy0op56hOhOjCQ=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.4/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "2fcd846e6d4b3adb7d4342dff20adf5c82e7f2352c6a47d2c58cd6fd69b6acdc",
+ "kich_thuoc": 53605584,
+ "chu_ky": "xCKdR/5rBHluDxqc76XcGsZMMS6oKC+IBMLXVLVWuswGsNqckpdl0MtFvt6BkfjRmEjVVdNlWDf916pCUexsBQ=="
 }
