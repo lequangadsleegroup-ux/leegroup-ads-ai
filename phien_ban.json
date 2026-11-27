@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.0.7",
+ "phien_ban": "1.0.8",
  "ngay": "2026-11-27",
- "ghi_chu": "Tự sửa 3 giây đầu video bị TikTok loại và tải lên Nội dung sáng tạo để chạy GMV Max",
+ "ghi_chu": "Tự lọc video KOC từng chạy tốt, nhắn xin phép KOC, KOC đồng ý thì tự sửa 3 giây đầu và chạy lại dưới kênh shop",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.7/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "3332a6ee91f026c566995df62504b639fb8bb50b2a47d75eccd9f9721ff355eb",
- "kich_thuoc": 92569038,
- "chu_ky": "ZJsnROlZafmZlk3PegWxv8LuW0VM2CT39UFncxzVu3ojr92jhT5k81awDlQs/1jnxkG6dSOMH8GBhtkoTAQtAA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.0.8/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "35540d365516fc227c7761ca50e7f8ec33a646affbfb428db9cf456d23f11731",
+ "kich_thuoc": 92583222,
+ "chu_ky": "nDkCtq2WIqfA/t3uZUAJaF9hSmjCD1yxj01V/YrmX44HpBLPAoJaOZgPsSolOUtdyGzLqqmGbNuEfcPo6dNkBw=="
 }
