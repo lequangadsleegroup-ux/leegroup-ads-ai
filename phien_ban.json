@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.1.1",
+ "phien_ban": "1.1.3",
  "ngay": "2026-12-06",
- "ghi_chu": "Sửa số liệu cho khớp Seller Center: chi phí quảng cáo lấy đủ cả Product GMV Max và LIVE GMV Max (trước chỉ có Product nên báo thiếu tiền ads); tự lấy bù chi phí quảng cáo GMV Max các ngày cũ (tới 180 ngày) và báo rõ nếu còn thiếu ngày; mỗi khoản bồi hoàn/điều chỉnh của sàn chỉ tính 1 lần (trước bị cộng trùng); không trừ 2 lần phí quảng cáo GMV Max trả bằng doanh thu. Ủy quyền TikTok Shop mở trong trình duyệt riêng của từng shop, không phải đăng xuất shop khác. Cột chat chỉ để chat (đề xuất camp chuyển sang tab Quảng cáo).",
+ "ghi_chu": "- Nút \"LÀM MỚI DỮ LIỆU NGAY\": bấm là lấy dữ liệu mới nhất của shop, có báo đang lấy và báo đã lấy xong. Lấy nhanh hơn: tool ghi nhớ dữ liệu, lần sau chỉ lấy phần mới.- Màn hình TikTok to hơn: bấm, gõ, cuộn, đăng nhập, nhập OTP ngay trong tool, không cần mở Chrome riêng.- Tự sửa lỗi \"profile already in use\" khi trình duyệt của shop bị kẹt.- Thanh AI: giao việc cho AI như kiểm tra lỗi vi phạm shop, kiểm tra lượt truy cập sản phẩm, phân tích sản phẩm có lãi, có triển vọng, phân tích trang đang mở.- Doanh thu thực nhận: chỉ tính tiền TikTok đã quyết toán trong khoảng ngày đã chọn. Có thêm số đơn đã giao chờ quyết toán và số tiền dự kiến nhận thêm.- Tab Quảng cáo: các camp nằm trong khung riêng để cuộn xem từng camp, thanh AI luôn hiện ở dưới cùng.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.1.1/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "74f4fe5e0f74e17bda9a2e9f8e753ee3de2f6bc32d0cbfa4cb5ae720ffc20874",
- "kich_thuoc": 92514481,
- "chu_ky": "sjeiIUr/jgsLCYuek2lY2amoxRdqGIZjyufzVNWs3asNJAXB8QzdUp3KykXwrDmftEvIX2EUZ309nelGZckSAA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.1.3/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "f9cf52008c3f8bb415c6a3751d3bd1e35a70f4f889fedaa5cbb45bbd588d6907",
+ "kich_thuoc": 92526578,
+ "chu_ky": "+zLr4WKT3eYf/heqEWINojr1QY9uZm/Z2wWTwaixTdK52m9lC3HBfRFkMEWdMEcJHvc6h4AJleJ+Er0R9bMIBg=="
 }
