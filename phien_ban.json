@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.1.0",
- "ngay": "2026-12-05",
- "ghi_chu": "Kết nối TikTok Shop bằng API chính thức (an toàn, đúng chính sách TikTok): đơn hàng, đối soát, trả hàng tự lấy qua API. Thêm ô Doanh thu thực nhận (tiền TikTok đã quyết toán sau khi trừ hoàn hàng, phí sàn, voucher, thuế, hoa hồng tiếp thị liên kết). Ô chọn ngày kiểu TikTok có lịch 2 tháng và nút chọn nhanh. Tab Quảng cáo: camp GMV Max lên trên, chấm xanh = đang chạy, màu xám = đang tắt. Tab Lợi nhuận ghi rõ công thức, số đơn đang giao và tiền ship hoàn. Mục Cài đặt đổi thành Nạp tiền, tính bằng USD, tối thiểu $8. Bỏ tính năng sửa video và nhắn KOC. Sau khi cập nhật: vào tab Kết nối, bấm \"Kết nối TikTok Shop\" và ủy quyền shop.",
+ "phien_ban": "1.1.1",
+ "ngay": "2026-12-06",
+ "ghi_chu": "Sửa số liệu cho khớp Seller Center: chi phí quảng cáo lấy đủ cả Product GMV Max và LIVE GMV Max (trước chỉ có Product nên báo thiếu tiền ads); tự lấy bù chi phí quảng cáo GMV Max các ngày cũ (tới 180 ngày) và báo rõ nếu còn thiếu ngày; mỗi khoản bồi hoàn/điều chỉnh của sàn chỉ tính 1 lần (trước bị cộng trùng); không trừ 2 lần phí quảng cáo GMV Max trả bằng doanh thu. Ủy quyền TikTok Shop mở trong trình duyệt riêng của từng shop, không phải đăng xuất shop khác. Cột chat chỉ để chat (đề xuất camp chuyển sang tab Quảng cáo).",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.1.0/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "614aef5a870aff1881571498fb5e68491c0d12f8c2bc7a103a7b99bcfe0daaf8",
- "kich_thuoc": 92505332,
- "chu_ky": "QXneB3SGTRMs3A6c/FnZ+A/GBjf7UtxVkIeWzYa7/Tasus79b1t+9EpJ77eU2sc5apw0rRiemHzV+V/LhJ4iDA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.1.1/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "74f4fe5e0f74e17bda9a2e9f8e753ee3de2f6bc32d0cbfa4cb5ae720ffc20874",
+ "kich_thuoc": 92514481,
+ "chu_ky": "sjeiIUr/jgsLCYuek2lY2amoxRdqGIZjyufzVNWs3asNJAXB8QzdUp3KykXwrDmftEvIX2EUZ309nelGZckSAA=="
 }
