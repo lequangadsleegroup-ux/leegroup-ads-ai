@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.0",
+ "phien_ban": "1.2.1",
  "ngay": "2026-12-07",
- "ghi_chu": "Thêm kênh Facebook: kết nối Quảng cáo Facebook (chi phí theo từng chiến dịch, tự gắn chiến dịch vào mã sản phẩm), đơn vận chuyển Giao Hàng Siêu Việt đăng nhập ngay trong tool (phí giao, phí hoàn đúng theo app; đơn hoàn khách hỗ trợ ship được tính tiền thu), Pancake POS, nhập file đối soát. Lợi nhuận Facebook và TikTok theo từng mã sản phẩm (lãi/lỗ, ads/đơn), top 5 mã lãi/lỗ ở tab Kết nối, bảng tổng TikTok + Shopee + Facebook. Thêm ô Shopee (nhập file đơn, doanh thu, quảng cáo). Giá nhập dùng chung 1 bảng. Tab Quảng cáo chia trên camp / dưới ra lệnh AI. Nút lưu/lấy dữ liệu báo đã xong. Tự cập nhật 90 phút/lần, lần đầu lấy 2 tháng. Sửa lỗi AI không trả lời (prefill). Tính năng TikTok / Facebook / Shopee mở theo gói của từng khách.",
+ "ghi_chu": "Lãi/lỗ theo từng mã sản phẩm nằm ngay trong ô lợi nhuận TikTok và Facebook (sửa lỗi bảng theo mã bị ẩn). Sửa lỗi trình duyệt của shop không mở được khi lấy chi phí GMV Max. Hết số ngày dùng: tool báo rõ và hướng dẫn liên hệ Admin để mở thêm ngày.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.0/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "1589fcde8291a46889a74ec55929ea751827a53b6e3e7a8f15dbf23f2290681c",
- "kich_thuoc": 92590000,
- "chu_ky": "trj9csiIcUBtyWpQMe/jmmCItJ2/v4KFDIjmS0e4kgjFxoh8G/4E6WgbgEb6lReQ/cAIIpH1+GRASn/2q1wQCA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.1/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "49d173cb47f1de356904919f5d9c2ee477acc7e39236bdeced25d949aaae8c8d",
+ "kich_thuoc": 92590855,
+ "chu_ky": "J6UAa9Nrk8Tj62tgTJgBkPuTUl8ZK2sGfd6/93UMs0hduHxSnWdxfTgLopeFhSvSlMcQ0n2PACWorCUPKB/wDA=="
 }
