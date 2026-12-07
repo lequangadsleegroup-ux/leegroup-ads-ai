@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.4",
+ "phien_ban": "1.2.5",
  "ngay": "2026-12-08",
- "ghi_chu": "Màn hình TikTok trong tool mượt hơn, nét hơn: bấm, kéo thả (captcha trượt) trực tiếp, nút Phóng to và nút Cửa sổ thật để thao tác như Chrome. Sửa AI quảng cáo trả lời trống.",
+ "ghi_chu": "Sửa màn hình TikTok bị trắng và lấy dữ liệu chậm (trình duyệt của shop không còn bị Windows cho ngủ khi nằm ẩn). Lấy bù chi phí ngày cũ chạy ngầm, không bắt khách chờ. Nút Cửa sổ thật hiện cửa sổ lên trên cùng. Thu nhỏ tool để làm việc khác: tool vẫn tự lấy dữ liệu, không tự tắt. Làm mới dữ liệu chỉ lấy chi phí quảng cáo hôm qua + hôm nay (ngày cũ đã lưu, không lấy lại), đơn hàng chỉ lấy phần thay đổi. AI tự bấm tới đúng trang trong Seller Center để lấy số liệu, không bắt khách bấm tay. AI tự kiểm tra vi phạm shop (điểm vi phạm, từng lỗi, hạn kháng nghị, việc cần làm).",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.4/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "9317a5ebcaf5b8e21a7c204b034315276d5ffc159dd9ba61a720ada5f8bf8cc4",
- "kich_thuoc": 92596224,
- "chu_ky": "xNcMw6qyiYCNf5EAEPQUTJa/rulwR3Hs8RorRI0gJRejN07Mq4s/yZgHUYfJ8oYpQCM94vCyJNwkwm3y90EzAw=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.5/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "dfa0387d62903103baf93bb3a0c547ada84853c3edb70971bdab70785038c779",
+ "kich_thuoc": 92602892,
+ "chu_ky": "OfwCcls1jbbcdtnC+IKc+p7foKc6FaZZrXdNMr1CIyzfb5redCmDbfR/ipEEz1uSwSibhaFGElpSOX1IukV1AA=="
 }
