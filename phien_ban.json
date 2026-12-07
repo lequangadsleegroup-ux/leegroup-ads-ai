@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.2",
+ "phien_ban": "1.2.3",
  "ngay": "2026-12-07",
- "ghi_chu": "Nút làm mới chuyển xanh ✓ khi lấy xong. Đơn hàng và doanh số gộp TikTok + Facebook + Shopee (kênh chưa kết nối ghi rõ). Bỏ danh sách camp ở tab Kết nối (đã có ở tab Quảng cáo). Thẻ camp gọn hơn, khung ra lệnh AI tách màu riêng. Lãi màu xanh ▲, lỗ màu đỏ ▼.",
+ "ghi_chu": "Thẻ camp quảng cáo: chi phí/đơn đã trừ đơn huỷ, lãi mỗi đơn sau mọi chi phí, tổng lãi camp, ý kiến như nhân viên chạy quảng cáo và nút Duyệt ngay trên thẻ. Tab Lợi nhuận tự mở rộng bảng cho dễ đọc. Ghi rõ doanh số đã trừ đơn huỷ, chi phí ads tính trên đơn không huỷ. Làm mới dữ liệu nhanh hơn (video lấy ngầm sau). AI quảng cáo không còn trả lời trống.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.2/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "10de8aab31d1dde98110df5fcf3e6bac9352b3d1dab2ee31bd75dc12ec18b328",
- "kich_thuoc": 92589971,
- "chu_ky": "oCHCAjZsW3dBlH1hJooT12oXOy+oxy97rSq+47xJz8MxDzQfVh2zv4tZVN9wlkUtlSEHEnSM7AnxDr/sf5JYAg=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.3/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "3010a163794e83caf69d2a9fc8df75a9cfb8dac3b173aa0d26bb3ba2a9c95616",
+ "kich_thuoc": 92595644,
+ "chu_ky": "FdmRRm+Qu3S4dZlaTU0M61tsCU40KXY48bKGdzgNMlnt5/zJQlt40oBQCz+w8p4kiqTvXVpZ4IS5D+1A297sBw=="
 }
