@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.3",
- "ngay": "2026-12-07",
- "ghi_chu": "Thẻ camp quảng cáo: chi phí/đơn đã trừ đơn huỷ, lãi mỗi đơn sau mọi chi phí, tổng lãi camp, ý kiến như nhân viên chạy quảng cáo và nút Duyệt ngay trên thẻ. Tab Lợi nhuận tự mở rộng bảng cho dễ đọc. Ghi rõ doanh số đã trừ đơn huỷ, chi phí ads tính trên đơn không huỷ. Làm mới dữ liệu nhanh hơn (video lấy ngầm sau). AI quảng cáo không còn trả lời trống.",
+ "phien_ban": "1.2.4",
+ "ngay": "2026-12-08",
+ "ghi_chu": "Màn hình TikTok trong tool mượt hơn, nét hơn: bấm, kéo thả (captcha trượt) trực tiếp, nút Phóng to và nút Cửa sổ thật để thao tác như Chrome. Sửa AI quảng cáo trả lời trống.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.3/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "3010a163794e83caf69d2a9fc8df75a9cfb8dac3b173aa0d26bb3ba2a9c95616",
- "kich_thuoc": 92595644,
- "chu_ky": "FdmRRm+Qu3S4dZlaTU0M61tsCU40KXY48bKGdzgNMlnt5/zJQlt40oBQCz+w8p4kiqTvXVpZ4IS5D+1A297sBw=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.4/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "9317a5ebcaf5b8e21a7c204b034315276d5ffc159dd9ba61a720ada5f8bf8cc4",
+ "kich_thuoc": 92596224,
+ "chu_ky": "xNcMw6qyiYCNf5EAEPQUTJa/rulwR3Hs8RorRI0gJRejN07Mq4s/yZgHUYfJ8oYpQCM94vCyJNwkwm3y90EzAw=="
 }
