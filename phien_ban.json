@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.1",
+ "phien_ban": "1.2.2",
  "ngay": "2026-12-07",
- "ghi_chu": "Lãi/lỗ theo từng mã sản phẩm nằm ngay trong ô lợi nhuận TikTok và Facebook (sửa lỗi bảng theo mã bị ẩn). Sửa lỗi trình duyệt của shop không mở được khi lấy chi phí GMV Max. Hết số ngày dùng: tool báo rõ và hướng dẫn liên hệ Admin để mở thêm ngày.",
+ "ghi_chu": "Nút làm mới chuyển xanh ✓ khi lấy xong. Đơn hàng và doanh số gộp TikTok + Facebook + Shopee (kênh chưa kết nối ghi rõ). Bỏ danh sách camp ở tab Kết nối (đã có ở tab Quảng cáo). Thẻ camp gọn hơn, khung ra lệnh AI tách màu riêng. Lãi màu xanh ▲, lỗ màu đỏ ▼.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.1/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "49d173cb47f1de356904919f5d9c2ee477acc7e39236bdeced25d949aaae8c8d",
- "kich_thuoc": 92590855,
- "chu_ky": "J6UAa9Nrk8Tj62tgTJgBkPuTUl8ZK2sGfd6/93UMs0hduHxSnWdxfTgLopeFhSvSlMcQ0n2PACWorCUPKB/wDA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.2/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "10de8aab31d1dde98110df5fcf3e6bac9352b3d1dab2ee31bd75dc12ec18b328",
+ "kich_thuoc": 92589971,
+ "chu_ky": "oCHCAjZsW3dBlH1hJooT12oXOy+oxy97rSq+47xJz8MxDzQfVh2zv4tZVN9wlkUtlSEHEnSM7AnxDr/sf5JYAg=="
 }
