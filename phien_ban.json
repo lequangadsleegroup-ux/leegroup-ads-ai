@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.1.3",
- "ngay": "2026-12-06",
- "ghi_chu": "- Nút \"LÀM MỚI DỮ LIỆU NGAY\": bấm là lấy dữ liệu mới nhất của shop, có báo đang lấy và báo đã lấy xong. Lấy nhanh hơn: tool ghi nhớ dữ liệu, lần sau chỉ lấy phần mới.- Màn hình TikTok to hơn: bấm, gõ, cuộn, đăng nhập, nhập OTP ngay trong tool, không cần mở Chrome riêng.- Tự sửa lỗi \"profile already in use\" khi trình duyệt của shop bị kẹt.- Thanh AI: giao việc cho AI như kiểm tra lỗi vi phạm shop, kiểm tra lượt truy cập sản phẩm, phân tích sản phẩm có lãi, có triển vọng, phân tích trang đang mở.- Doanh thu thực nhận: chỉ tính tiền TikTok đã quyết toán trong khoảng ngày đã chọn. Có thêm số đơn đã giao chờ quyết toán và số tiền dự kiến nhận thêm.- Tab Quảng cáo: các camp nằm trong khung riêng để cuộn xem từng camp, thanh AI luôn hiện ở dưới cùng.",
+ "phien_ban": "1.2.0",
+ "ngay": "2026-12-07",
+ "ghi_chu": "Thêm kênh Facebook: kết nối Quảng cáo Facebook (chi phí theo từng chiến dịch, tự gắn chiến dịch vào mã sản phẩm), đơn vận chuyển Giao Hàng Siêu Việt đăng nhập ngay trong tool (phí giao, phí hoàn đúng theo app; đơn hoàn khách hỗ trợ ship được tính tiền thu), Pancake POS, nhập file đối soát. Lợi nhuận Facebook và TikTok theo từng mã sản phẩm (lãi/lỗ, ads/đơn), top 5 mã lãi/lỗ ở tab Kết nối, bảng tổng TikTok + Shopee + Facebook. Thêm ô Shopee (nhập file đơn, doanh thu, quảng cáo). Giá nhập dùng chung 1 bảng. Tab Quảng cáo chia trên camp / dưới ra lệnh AI. Nút lưu/lấy dữ liệu báo đã xong. Tự cập nhật 90 phút/lần, lần đầu lấy 2 tháng. Sửa lỗi AI không trả lời (prefill). Tính năng TikTok / Facebook / Shopee mở theo gói của từng khách.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.1.3/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "f9cf52008c3f8bb415c6a3751d3bd1e35a70f4f889fedaa5cbb45bbd588d6907",
- "kich_thuoc": 92526578,
- "chu_ky": "+zLr4WKT3eYf/heqEWINojr1QY9uZm/Z2wWTwaixTdK52m9lC3HBfRFkMEWdMEcJHvc6h4AJleJ+Er0R9bMIBg=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.0/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "1589fcde8291a46889a74ec55929ea751827a53b6e3e7a8f15dbf23f2290681c",
+ "kich_thuoc": 92590000,
+ "chu_ky": "trj9csiIcUBtyWpQMe/jmmCItJ2/v4KFDIjmS0e4kgjFxoh8G/4E6WgbgEb6lReQ/cAIIpH1+GRASn/2q1wQCA=="
 }
