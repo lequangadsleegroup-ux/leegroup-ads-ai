@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.6",
+ "phien_ban": "1.2.7",
  "ngay": "2026-12-08",
- "ghi_chu": "Màn hình làm việc bên phải rộng to hơn, hợp máy màn hình nhỏ; ô nhập giá nhập to, dễ điền. Bảng giá nhập tự lấy ĐỦ mọi sản phẩm/SKU đang có trên TikTok Shop (kể cả SKU chưa bán). Dữ liệu đơn hàng, quyết toán, chi phí GMV Max và Facebook luôn lấy đủ từ 30/08/2026 đến nay. Màn hình tự co giãn theo mọi cỡ màn hình, không mất chữ (bảng dài tự cuộn ngang, màn hình hẹp tự xếp dọc). Trình duyệt của shop bị treo thì tự mở lại, không còn lỗi Target page/createTarget.",
+ "ghi_chu": "Màn hình tự co giãn theo mọi cỡ màn hình, không mất chữ (bảng dài tự cuộn ngang, màn hình hẹp tự xếp dọc, tab tự xuống hàng). Trình duyệt của shop bị treo thì tự mở lại, không còn lỗi Target page / createTarget.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.6/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "d15248daaf50c013a923ef244e451a4c6bf05969389ece922acbef2e82187485",
- "kich_thuoc": 92606258,
- "chu_ky": "3s7/sRlc4MD95WHdp9/QiMXkOi+qMLN05OClwFywk/0FjI9T9VqkDvFJxeJcGhKsOEmgfqa3yN6okfoYJd3ODg=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.7/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "c1b6e78d616ffcbeb5e5580450a3f997886ac37295cb468efbb6236e25d939c1",
+ "kich_thuoc": 92606536,
+ "chu_ky": "Frcfb8Nv6QXFoy7jekpCLYHjPCH1in3HKBROFbTa2SW4zCIavXevy3zyIIdw343EJLJzY2Cz0ESIa2q7ClS0Ag=="
 }
