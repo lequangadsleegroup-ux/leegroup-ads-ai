@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.8",
+ "phien_ban": "1.2.9",
  "ngay": "2026-12-08",
- "ghi_chu": "Màn hình tự co giãn theo mọi cỡ màn hình, không mất chữ (bảng dài tự cuộn ngang, màn hình hẹp tự xếp dọc, tab tự xuống hàng). Trình duyệt của shop bị treo (lỗi createTarget / Target page closed) thì tool tự mở lại trình duyệt chạy ẩn, giữ đăng nhập và tự làm lại việc đang lỗi, khách không phải tắt tool. Bảng giá nhập lấy đủ mọi SKU của shop; dữ liệu luôn đủ từ 30/08/2026.",
+ "ghi_chu": "Tab gọn nhỏ lại. Ô Chi phí ads và Chi phí QC/đơn hiện đủ TikTok, Facebook, Shopee. Facebook: doanh thu = tiền COD thực nhận từ đơn vị vận chuyển; chi phí QC/đơn chia theo đơn đã lên đơn vị vận chuyển, báo số lượt mua camp chưa lên đơn và chi phí/đơn nếu lên đủ; lấy ĐỦ toàn bộ đơn Giao Hàng Siêu Việt từ 30/08/2026. TikTok: gộp Doanh thu thực nhận và Lãi/Lỗ vào 1 khung. Báo rõ đang lấy dữ liệu ẩn (số liệu chưa chuẩn) hoặc đã lấy dữ liệu chuẩn từ ngày nào đến ngày nào.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.8/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "d098cca9c021d140ed8051cdc66a92a499292a951b6f6c60db56c1262eb9a78f",
- "kich_thuoc": 92607119,
- "chu_ky": "mQQ2cqqNZYdb89uAI0VoRWP4AGWZEfsG2/FmWk8xjQ/1gS43bu9w8x6Od/QpqHDPZLc7DmDIC2HqhFTzd2apCQ=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.9/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "74289405316ed0093f9ec70d892cd0bda859ff71b6eb33801e4221c7af8c4799",
+ "kich_thuoc": 92610799,
+ "chu_ky": "EyIEJxqiQYDnwrU/vgGFGClahGjQlkLWgMC8nznwyYnG9EQ9+4qZmMEHjk/Xs6F+gFlNaLdt10k3l/cDzBGDBQ=="
 }
