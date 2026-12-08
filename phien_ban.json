@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.5",
+ "phien_ban": "1.2.6",
  "ngay": "2026-12-08",
- "ghi_chu": "Sửa màn hình TikTok bị trắng và lấy dữ liệu chậm (trình duyệt của shop không còn bị Windows cho ngủ khi nằm ẩn). Lấy bù chi phí ngày cũ chạy ngầm, không bắt khách chờ. Nút Cửa sổ thật hiện cửa sổ lên trên cùng. Thu nhỏ tool để làm việc khác: tool vẫn tự lấy dữ liệu, không tự tắt. Làm mới dữ liệu chỉ lấy chi phí quảng cáo hôm qua + hôm nay (ngày cũ đã lưu, không lấy lại), đơn hàng chỉ lấy phần thay đổi. AI tự bấm tới đúng trang trong Seller Center để lấy số liệu, không bắt khách bấm tay. AI tự kiểm tra vi phạm shop (điểm vi phạm, từng lỗi, hạn kháng nghị, việc cần làm).",
+ "ghi_chu": "Màn hình làm việc bên phải rộng to hơn, hợp máy màn hình nhỏ; ô nhập giá nhập to, dễ điền. Bảng giá nhập tự lấy ĐỦ mọi sản phẩm/SKU đang có trên TikTok Shop (kể cả SKU chưa bán). Dữ liệu đơn hàng, quyết toán, chi phí GMV Max và Facebook luôn lấy đủ từ 30/08/2026 đến nay. Màn hình tự co giãn theo mọi cỡ màn hình, không mất chữ (bảng dài tự cuộn ngang, màn hình hẹp tự xếp dọc). Trình duyệt của shop bị treo thì tự mở lại, không còn lỗi Target page/createTarget.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.5/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "dfa0387d62903103baf93bb3a0c547ada84853c3edb70971bdab70785038c779",
- "kich_thuoc": 92602892,
- "chu_ky": "OfwCcls1jbbcdtnC+IKc+p7foKc6FaZZrXdNMr1CIyzfb5redCmDbfR/ipEEz1uSwSibhaFGElpSOX1IukV1AA=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.6/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "d15248daaf50c013a923ef244e451a4c6bf05969389ece922acbef2e82187485",
+ "kich_thuoc": 92606258,
+ "chu_ky": "3s7/sRlc4MD95WHdp9/QiMXkOi+qMLN05OClwFywk/0FjI9T9VqkDvFJxeJcGhKsOEmgfqa3yN6okfoYJd3ODg=="
 }
