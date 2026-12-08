@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.2.9",
+ "phien_ban": "1.3.0",
  "ngay": "2026-12-08",
- "ghi_chu": "Tab gọn nhỏ lại. Ô Chi phí ads và Chi phí QC/đơn hiện đủ TikTok, Facebook, Shopee. Facebook: doanh thu = tiền COD thực nhận từ đơn vị vận chuyển; chi phí QC/đơn chia theo đơn đã lên đơn vị vận chuyển, báo số lượt mua camp chưa lên đơn và chi phí/đơn nếu lên đủ; lấy ĐỦ toàn bộ đơn Giao Hàng Siêu Việt từ 30/08/2026. TikTok: gộp Doanh thu thực nhận và Lãi/Lỗ vào 1 khung. Báo rõ đang lấy dữ liệu ẩn (số liệu chưa chuẩn) hoặc đã lấy dữ liệu chuẩn từ ngày nào đến ngày nào.",
+ "ghi_chu": "Facebook lấy đủ và đúng đơn từ Giao Hàng Siêu Việt (khớp số đơn trên app), lần sau chỉ đọc đơn mới và đơn chưa xong nên nhanh hơn; ads Facebook = tổng các tài khoản đang kết nối. Giá nhập: đánh số thứ tự sản phẩm, đóng khung tên sản phẩm, sản phẩm chỉ có bên Facebook có ghi chú để xác nhận Đúng hoặc Xoá. Khung làm việc bằng nửa màn hình, kéo chỉnh được; mở tool vào tab Kết nối; bảng lãi/lỗ theo mã gọn hơn. Cửa sổ thật bị thu nhỏ vẫn chạy và chiếu liên tục. Lấy dữ liệu nhanh hơn, sửa lỗi số liệu Hôm nay không tự cập nhật. Bảo vệ bản quyền: chỉ mở được trong cửa sổ tool, chặn xem mã/sao chép. Tab Quảng cáo chia 3 tab con TikTok / Facebook / Shopee. Ô Đơn hàng ghi rõ đơn gửi đi, hoàn về, huỷ từng kênh; tiêu đề kênh to hơn. Đồng hồ quay khi đang lấy dữ liệu. Màn hình TikTok tự mở Seller Center. Áp dụng giá chung tự lưu và báo đã cập nhật. Tab Lợi nhuận chia 3 tab con TikTok / Facebook / Shopee. Tab Nạp tiền có mục Đổi key máy: dán key mới khi gia hạn hoặc mở thêm tính năng, dữ liệu giữ nguyên. Tab Quảng cáo có ô chọn khoảng ngày, dùng chung khoảng ngày với Kết nối và Lợi nhuận. Giá nhập hiện dạng 170.000 dễ nhìn. Ô GMV Max báo đã đăng nhập khi shop đã ủy quyền; ô số liệu to, dễ đọc hơn.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.2.9/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "74289405316ed0093f9ec70d892cd0bda859ff71b6eb33801e4221c7af8c4799",
- "kich_thuoc": 92610799,
- "chu_ky": "EyIEJxqiQYDnwrU/vgGFGClahGjQlkLWgMC8nznwyYnG9EQ9+4qZmMEHjk/Xs6F+gFlNaLdt10k3l/cDzBGDBQ=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.3.0/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "0b2e1667fdd65a2faff135087fbaab263f459a6471cb9bdd47f8411cabf8c1ca",
+ "kich_thuoc": 91898307,
+ "chu_ky": "IF/gUM47ZvmOE1U1jfOw3AjaWfnyvjaeI9IlMfF13zb+ZshnypAGarhPWAG+3wHW5HYxvOpmhnAvJ0niroaLBA=="
 }
