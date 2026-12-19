@@ -1,10 +1,10 @@
 {
- "phien_ban": "1.5.1",
+ "phien_ban": "1.5.2",
  "ngay": "2026-12-19",
  "ghi_chu": "Đã có bản cập nhật mới.",
  "bat_buoc": true,
- "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.5.1/LEEGROUP_ADS_AI_ban_khach.zip",
- "sha256": "1c78f4f05e12814b140504d4c01770da1bcc6eb16cda2bbe6bd4b4dddb756409",
- "kich_thuoc": 109445159,
- "chu_ky": "TaSHmSREb5M2UT+CozENc2u1UdX8XZFw6AEhLIVeXGQZs3krWvzTHKha6UuzzYppDO4bEHN1BoHOOqptjc2sBw=="
+ "tai_ve": "https://github.com/lequangadsleegroup-ux/leegroup-ads-ai/releases/download/v1.5.2/LEEGROUP_ADS_AI_ban_khach.zip",
+ "sha256": "26e4934a4dd770e421d0491873b3746fddde77f789960dd0a4eb410d51a8bdfd",
+ "kich_thuoc": 109443566,
+ "chu_ky": "4RuToFLjj/a5Yc1J3ghZ/eLaYpxF2x3q+IpQZ6/4EwGdjBPpe4PUXbErGX7buP2r/uESwNPMtfUvWEblaK1AAg=="
 }
